@@ -105,7 +105,6 @@ footer a{color:var(--soft);text-decoration:none}footer a:hover{color:var(--ink)}
 <section class="intro">
 <h1>Publish your game with Redkrane</h1>
 <p>Share your game’s details below. The Redkrane team will review them and contact you by email.</p>
-<p class="note">Preview version. You can try the form and the agreement popup, but nothing is sent from this page.</p>
 <h2>Keep these ready</h2>
 <ul class="need"><li>A link to a playable build, trailer or store page</li><li>A short description of your game</li><li>An email address we can reach you on</li></ul>
 </section>
@@ -149,7 +148,7 @@ footer a{color:var(--soft);text-decoration:none}footer a:hover{color:var(--ink)}
 <label class="acc"><input type="checkbox" id="acc"><span>I have read and accept the <button type="button" class="lnk" data-open="terms">Terms &amp; Conditions</button> and <button type="button" class="lnk" data-open="privacy">Privacy Policy</button>.</span></label>
 <button type="submit" id="go">Send game details</button>
 
-<p class="err" id="err" role="alert" hidden>Preview only: this form is not connected to a server here, so nothing was sent. It will send submissions once the page is deployed on Netlify at publish.redkrane.com.</p>
+<p class="err" id="err" role="alert" hidden>Couldn’t send your details. Check your connection and try again.</p>
 </div>
 </form>
 
@@ -224,7 +223,6 @@ footer a{color:var(--soft);text-decoration:none}footer a:hover{color:var(--ink)}
 </div>
 
 <script>
-window.fetch=function(){return Promise.reject(new Error("preview"))};
 (function(){
 var f=document.getElementById('publishingForm'),b=document.getElementById('go'),er=document.getElementById('err'),dn=document.getElementById('done');
 var ov=document.getElementById('rk-legal-overlay'),tc=document.getElementById('rk-terms-check'),pc=document.getElementById('rk-privacy-check'),ag=document.getElementById('rk-agree'),cn=document.getElementById('rk-cancel');
