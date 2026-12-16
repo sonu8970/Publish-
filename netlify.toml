@@ -14,3 +14,8 @@
   from = "/account"
   to = "/index.html"
   status = 200
+
+[[redirects]]
+  from = "/confirm"
+  to = "/index.html"
+  status = 200
